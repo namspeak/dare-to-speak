@@ -65,3 +65,12 @@ footer{background:#081311!important;border-top:3px solid transparent;border-imag
 
 /* Nhãn trên nền tối: teal sáng cho dễ đọc */
 #quote-cta .section-label,#final-cta .section-label,#trust-bar .section-label,footer .section-label{color:var(--teal-light)!important}
+
+/* Chữ gradient bị cắt mất dấu tiếng Việt: nới vùng nền, bù margin âm để bố cục giữ nguyên */
+.grad-text,.hero-title .line2,.pain-header h2 span,.benefits-header h2 span,.trainer-content h2 span,#faq h2 span,.why-quote em{
+  padding-top:.3em;margin-top:-.3em;padding-bottom:.12em;margin-bottom:-.12em;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone
+}
+
+/* Tiêu đề: cân dòng để tránh tách từ ghép tiếng Việt ra hai dòng */
+h1,h2,h3,blockquote p{text-wrap:balance}
