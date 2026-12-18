@@ -7,7 +7,7 @@ Trang tĩnh, phục vụ tại `/sach/` (`sach/index.html`).
 - `assets/brand-refresh.css` — màu/nhấn thương hiệu (cam–đỏ–tím–đen)
 - `assets/app.js` — popup đặt sách demo, đọc thử, mục lục
 - `assets/data/demo-content.js` — **nội dung demo** (mục lục, đoạn đọc thử), cần thay bằng bản tác giả duyệt
-- `assets/fonts/fonts.css` — Anton, Barlow Condensed, Plus Jakarta Sans (Google Fonts)
+- `assets/fonts/fonts.css` — Anton, Barlow Condensed, Montserrat (Google Fonts)
 - `assets/images/book-reference.webp` — **bìa tạm** do dựng lại; thay bằng bìa thật (tỉ lệ 5:7)
 - `downloads/speak-reading-sample-demo.pdf` — PDF đọc thử demo
 
