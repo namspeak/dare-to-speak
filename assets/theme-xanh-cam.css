@@ -1,0 +1,67 @@
+/* Tone xanh lá + cam cho trang chủ daretospeak.vn (cùng bảng màu s-peak.vn và /sach/).
+   Nạp sau <style> nội tuyến. Gỡ dòng <link> nạp file này là về giao diện cũ. */
+:root{
+  --teal:#10a89a;--teal-deep:#0e8a7d;--teal-ink:#084740;--teal-light:#3fb8a9;--teal-text:#0b7166;
+  --green:#26b060;--mint:#c8eedc;--mint-soft:#e8f6ef;--paper:#f7f5f2;
+  --gradient-green:linear-gradient(90deg,var(--teal),var(--green));
+  --stripe:linear-gradient(90deg,var(--teal) 0%,var(--green) 38%,var(--orange) 62%,var(--red) 100%);
+  --glow-dark:radial-gradient(circle at 0 0,rgba(16,168,154,.38),transparent 46%),radial-gradient(circle at 100% 100%,rgba(255,138,53,.26),transparent 46%);
+}
+::selection{background:var(--teal);color:#fff}
+
+/* Thanh điều hướng và footer: xanh đen + dải màu */
+nav{background:rgba(8,28,26,.95)!important;border-bottom:3px solid transparent!important;border-image:var(--stripe) 1!important}
+footer{background:#081311!important;border-top:3px solid transparent;border-image:var(--stripe) 1}
+
+/* Nhãn nhỏ, số thứ tự: teal (cam giữ cho nút và từ khóa chính) */
+.section-label,.editorial-label,.day-meta,.pricing-title,.pain-num,.pain-num-card .pain-num,.benefit-row-number,
+.trainer-name-card .trainer-role,.testi-mini-card .mini-role,.hero-event-time,.faq-q .toggle{color:var(--teal-text)!important}
+.hero-badge{background:var(--mint-soft)!important;border-color:var(--mint)!important;color:var(--teal-text)!important}
+
+/* Hero: nền giấy, ánh teal trái trên + cam phải dưới */
+#hero{background:radial-gradient(ellipse at 8% 20%,rgba(16,168,154,.16),transparent 46%),radial-gradient(ellipse at 95% 90%,rgba(255,138,53,.14),transparent 46%),linear-gradient(135deg,#f7f5f2,#eef4f0)!important}
+.hero-event-info{border-left-color:var(--teal)!important;background:var(--mint-soft)!important}
+.hero-authority{border-left-color:var(--teal)!important}
+.price-card{background:var(--mint-soft)!important;border-color:var(--mint)!important}
+
+/* Dải số liệu tối */
+#trust-bar{background:var(--glow-dark),#0a1211!important}
+.trust-stats strong{color:var(--teal-light)!important}
+.trust-stats > div{border-left-color:rgba(63,184,169,.35)!important}
+
+/* Logo khách hàng, đánh giá, hoạt động: nền mint nhẹ thay kem cam */
+#client-logos{background:var(--mint-soft)!important}
+#testimonials{background:var(--mint-soft)!important}
+#activity-gallery{background:radial-gradient(circle at 12% 28%,rgba(16,168,154,.14),transparent 30%),radial-gradient(circle at 88% 72%,rgba(255,138,53,.10),transparent 32%),var(--paper)!important}
+#activity-gallery::before{background:linear-gradient(90deg,rgba(247,245,242,.92),transparent 14%,transparent 86%,rgba(247,245,242,.92))!important}
+
+/* Khối nhấn trong "Vì sao" và học bổng */
+.why-highlight{background:var(--mint-soft)!important;border-left-color:var(--teal)!important}
+.why-highlight strong{color:var(--teal-text)!important}
+.benefits-scholarship{border-color:var(--mint)!important;background:radial-gradient(circle at 92% 16%,rgba(16,168,154,.16),transparent 34%),var(--mint-soft)!important}
+
+/* Lộ trình 3 ngày: đầu thẻ teal đậm, chấm xanh lá */
+.day-header{background:linear-gradient(135deg,var(--teal-ink),var(--teal-deep))!important}
+.day-header .day-meta,.day-header *{color:#fff}
+.outcome-dot,#curriculum .outcome-dot{background:var(--mint-soft)!important;border-color:var(--green)!important}
+.cred-dot{background:var(--gradient-green)!important}
+
+/* Thẻ đánh giá */
+.testi-card:hover{border-color:var(--teal-light)!important}
+.testi-avatar{background:var(--gradient-green)!important}
+
+/* Bảng giá: viền trên dải màu, tick xanh lá */
+.pricing-card::before{background:var(--stripe)!important}
+.perk-check{background:var(--mint-soft)!important;border-color:var(--green)!important;color:var(--green)!important}
+
+/* Các khối tối: xanh đen có ánh teal/cam */
+#quote-cta,#final-cta{background:var(--glow-dark),#0a1211!important}
+#quote-cta::before{background:radial-gradient(ellipse,rgba(16,168,154,.16),transparent 70%)!important}
+
+/* Form đăng ký */
+.registration-dialog{background:radial-gradient(circle at 100% 0%,rgba(16,168,154,.14),transparent 36%),#fff!important}
+.registration-field input:focus,.registration-field select:focus{border-color:var(--teal)!important;box-shadow:0 0 0 3px rgba(16,168,154,.18)!important}
+.payment-summary{border-color:var(--mint)!important;background:linear-gradient(125deg,var(--mint-soft),#fff)!important}
+
+/* Nhãn trên nền tối: teal sáng cho dễ đọc */
+#quote-cta .section-label,#final-cta .section-label,#trust-bar .section-label,footer .section-label{color:var(--teal-light)!important}
