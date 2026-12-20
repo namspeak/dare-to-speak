@@ -1,0 +1,58 @@
+/* Glassmorphism (bản thử) cho daretospeak.vn: giữ tone xanh lá–cam, đổi bề mặt vài khối sang kính mờ.
+   Nạp SAU theme-xanh-cam.css. Gỡ dòng nạp file này là về giao diện hiện tại. */
+:root {
+  --glass-l-bg: rgba(255, 255, 255, .5);
+  --glass-l-line: rgba(255, 255, 255, .78);
+  --glass-l-shadow: 0 28px 70px -30px rgba(8, 71, 64, .5), inset 0 1px 0 rgba(255, 255, 255, .9);
+  --glass-blur: blur(20px) saturate(160%);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --glass-l-bg: rgba(255, 255, 255, .95); }
+}
+
+/* 1. Thanh menu: kính tối trong hơn */
+nav {
+  background: rgba(8, 28, 26, .8) !important;
+  -webkit-backdrop-filter: var(--glass-blur) !important;
+  backdrop-filter: var(--glass-blur) !important;
+}
+
+/* 2. Hero: ánh màu đậm hơn phía sau thẻ giữ chỗ */
+#hero {
+  background:
+    radial-gradient(40% 50% at 8% 18%, rgba(16, 168, 154, .32), transparent 70%),
+    radial-gradient(36% 46% at 94% 60%, rgba(255, 138, 53, .30), transparent 70%),
+    radial-gradient(30% 34% at 55% 100%, rgba(38, 176, 96, .18), transparent 70%),
+    #f2f5f2 !important;
+}
+.hero-registration-card {
+  background: var(--glass-l-bg) !important;
+  border: 1px solid var(--glass-l-line) !important;
+  box-shadow: var(--glass-l-shadow) !important;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+.hero-event-info { background: rgba(232, 246, 239, .7) !important; }
+.hero-countdown-unit {
+  background: rgba(255, 255, 255, .55) !important;
+  border-color: rgba(255, 255, 255, .8) !important;
+}
+
+/* 3. Bảng giá: kính trên nền ánh teal–cam */
+#pricing {
+  background:
+    radial-gradient(30% 45% at 22% 40%, rgba(16, 168, 154, .30), transparent 70%),
+    radial-gradient(28% 45% at 80% 65%, rgba(255, 138, 53, .30), transparent 70%),
+    #f4f6f3 !important;
+}
+.pricing-card {
+  background: var(--glass-l-bg) !important;
+  border: 1px solid var(--glass-l-line) !important;
+  box-shadow: var(--glass-l-shadow) !important;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+@media (max-width: 640px) {
+  :root { --glass-blur: blur(12px) saturate(150%); }
+}
