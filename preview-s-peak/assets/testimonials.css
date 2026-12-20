@@ -1819,3 +1819,40 @@ html[lang="en"] .t-wall--carousel .t-post button::after { content: "Click to rea
 @media (prefers-reduced-motion: reduce) {
   .t-wall--carousel { scroll-behavior: auto; }
 }
+
+/* Điều hướng bằng nút mũi tên hai bên thay cho thanh cuộn */
+.t-wall--carousel { scrollbar-width: none; -ms-overflow-style: none; }
+.t-wall--carousel::-webkit-scrollbar { display: none; }
+.t-carousel-bar { justify-content: flex-start; }
+.t-carousel-nav {
+  position: absolute;
+  z-index: 3;
+  top: 44px;
+  right: 0;
+  bottom: 18px;
+  left: 0;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+.t-carousel-btn {
+  width: 54px;
+  height: 54px;
+  border: 0;
+  background: #0e8a7d;
+  color: #fff;
+  font-size: 2rem;
+  box-shadow: 0 12px 28px -10px rgba(8, 71, 64, .6);
+  pointer-events: auto;
+}
+.t-carousel-btn[data-carousel-prev] { margin-left: -22px; }
+.t-carousel-btn[data-carousel-next] { margin-right: -22px; }
+.t-carousel-btn:hover:not(:disabled) { background: #084740; }
+.t-carousel-btn:disabled { opacity: 0; pointer-events: none; }
+@media (max-width: 1240px) {
+  .t-carousel-btn[data-carousel-prev] { margin-left: 4px; }
+  .t-carousel-btn[data-carousel-next] { margin-right: 4px; }
+}
+@media (max-width: 560px) {
+  .t-carousel-btn { width: 46px; height: 46px; font-size: 1.7rem; }
+}

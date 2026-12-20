@@ -510,10 +510,11 @@
       track.scrollTo({ left: slides[idx].offsetLeft - slides[0].offsetLeft, behavior: 'smooth' });
     };
     const update = () => {
-      const i = current();
+      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      const i = atEnd ? slides.length - 1 : current();
       if (count) count.textContent = (i + 1) + ' / ' + slides.length;
       if (prev) prev.disabled = track.scrollLeft <= 2;
-      if (next) next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      if (next) next.disabled = atEnd;
     };
     prev && prev.addEventListener('click', () => go(current() - 1));
     next && next.addEventListener('click', () => go(current() + 1));
